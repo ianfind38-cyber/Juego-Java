@@ -1,0 +1,69 @@
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  flex-direction: column;
+}
+
+#intentoJugador {
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #4a4a4a;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+#intentoJugador:focus {
+  border-color: #6c63ff;
+}
+
+#contador {
+  font-size: 20px;
+  color: #333;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#comprobarBtn, #reiniciarBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#comprobarBtn {
+  background-color: #6c63ff;
+  color: white;
+}
+
+#comprobarBtn:hover {
+  background-color: #574fd6;
+  transform: scale(1.05);
+}
+
+#reiniciarBtn {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+#reiniciarBtn:hover {
+  background-color: #e85555;
+  transform: scale(1.05);
+}
+
+#resultado {
+  font-size: 20px;
+  color: #333;
+  margin-top: 15px;
+  font-weight: bold;
+}
